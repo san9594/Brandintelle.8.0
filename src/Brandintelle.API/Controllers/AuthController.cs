@@ -1,14 +1,14 @@
-using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Authorization;
-using Brandintelle.Application.Interfaces.Services;
+using System.Text;
+using System.Text.Json;
 using Brandintelle.Application.DTOs.Auth;
 using Brandintelle.Application.DTOs.Cache;
 using Brandintelle.Application.Enums;
 using Brandintelle.Application.Interfaces.Repositories;
+using Brandintelle.Application.Interfaces.Services;
 using Brandintelle.Persistence.Entities;
 using Brandintelle.Shared.Response;
-using System.Text;
-using System.Text.Json;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
 namespace Brandintelle.API.Controllers;
 
@@ -65,13 +65,13 @@ public class AuthController : ControllerBase
             if (requestJson.Contains("appCode") || requestJson.Contains("AppCode"))
             {
                 var enterpriseRequest = System.Text.Json.JsonSerializer.Deserialize<MnetLoginParams>(requestJson);
-                return await HandleEnterpriseLogin(enterpriseRequest!);
+                return HandleEnterpriseLogin(enterpriseRequest!);
             }
             // Otherwise handle as simple login (has Username)
             else if (requestJson.Contains("username") || requestJson.Contains("Username"))
             {
                 var simpleRequest = System.Text.Json.JsonSerializer.Deserialize<LoginRequest>(requestJson);
-                return await HandleSimpleLogin(simpleRequest!);
+                return await HandleSimpleLogin1(simpleRequest!);
             }
             else
             {
@@ -85,7 +85,7 @@ public class AuthController : ControllerBase
         }
     }
 
-    private async Task<IActionResult> HandleSimpleLogin(LoginRequest request)
+    private async Task<IActionResult> HandleSimpleLogin1(LoginRequest request)
     {
         try
         {
