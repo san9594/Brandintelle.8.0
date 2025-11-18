@@ -1,0 +1,16 @@
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/bin/Debug/net8.0/Brandintelle.Identity.deps.json
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/bin/Debug/net8.0/Brandintelle.Identity.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/bin/Debug/net8.0/Brandintelle.Identity.pdb
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/bin/Debug/net8.0/Brandintelle.Shared.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/bin/Debug/net8.0/Brandintelle.Shared.pdb
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.csproj.AssemblyReference.cache
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.AssemblyInfoInputs.cache
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.AssemblyInfo.cs
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.csproj.CoreCompileInputs.cache
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.sourcelink.json
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandint.5C96FE74.Up2Date
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/refint/Brandintelle.Identity.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/Brandintelle.Identity.pdb
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/Debug/net8.0/ref/Brandintelle.Identity.dll

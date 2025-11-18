@@ -1,0 +1,37 @@
+# Development Dockerfile with hot reload support
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS development
+
+WORKDIR /app
+
+# Install dotnet tools
+RUN dotnet tool install --global dotnet-ef
+RUN dotnet tool install --global dotnet-watch
+ENV PATH="$PATH:/root/.dotnet/tools"
+
+# Copy project files for restore
+COPY ["src/Brandintelle.API/Brandintelle.API.csproj", "src/Brandintelle.API/"]
+COPY ["src/Brandintelle.Application/Brandintelle.Application.csproj", "src/Brandintelle.Application/"]
+COPY ["src/Brandintelle.Infrastructure/Brandintelle.Infrastructure.csproj", "src/Brandintelle.Infrastructure/"]
+COPY ["src/Brandintelle.Persistence/Brandintelle.Persistence.csproj", "src/Brandintelle.Persistence/"]
+COPY ["src/Brandintelle.Shared/Brandintelle.Shared.csproj", "src/Brandintelle.Shared/"]
+COPY ["src/Brandintelle.Identity/Brandintelle.Identity.csproj", "src/Brandintelle.Identity/"]
+
+# Restore packages
+RUN dotnet restore "src/Brandintelle.API/Brandintelle.API.csproj"
+
+# Copy source code
+COPY . .
+
+# Set working directory to API project
+WORKDIR /app/src/Brandintelle.API
+
+# Expose ports
+EXPOSE 8080
+EXPOSE 8081
+
+# Set environment
+ENV ASPNETCORE_ENVIRONMENT=Development
+ENV ASPNETCORE_URLS=https://+:8081;http://+:8080
+
+# Use dotnet watch for hot reload in development
+CMD ["dotnet", "watch", "run", "--no-restore", "--urls", "https://+:8081;http://+:8080"]

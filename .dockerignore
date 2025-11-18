@@ -1,0 +1,84 @@
+# .dockerignore - Optimize Docker build context
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs/
+*.txt
+
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+**/TestResults/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Test coverage
+*.coverage
+*.coveragexml
+coverage/
+
+# Logs
+logs/
+*.log
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+
+# Docker files (don't copy Docker files into Docker)
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Environment files (security)
+.env
+.env.local
+.env.production
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Upgrade logs
+UpgradeLog*.htm
+UpgradeLog*.XML
+
+# Backup folder for Package Reference Convert tool
+MigrationBackup/

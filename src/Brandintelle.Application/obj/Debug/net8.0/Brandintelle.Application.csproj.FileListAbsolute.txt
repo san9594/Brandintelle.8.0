@@ -1,0 +1,16 @@
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/bin/Debug/net8.0/Brandintelle.Application.deps.json
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/bin/Debug/net8.0/Brandintelle.Application.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/bin/Debug/net8.0/Brandintelle.Application.pdb
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/bin/Debug/net8.0/Brandintelle.Shared.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/bin/Debug/net8.0/Brandintelle.Shared.pdb
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.csproj.AssemblyReference.cache
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.AssemblyInfoInputs.cache
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.AssemblyInfo.cs
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.csproj.CoreCompileInputs.cache
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.sourcelink.json
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandint.65A340EE.Up2Date
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/refint/Brandintelle.Application.dll
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/Brandintelle.Application.pdb
+/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/Debug/net8.0/ref/Brandintelle.Application.dll

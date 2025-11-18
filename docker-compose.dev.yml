@@ -1,0 +1,100 @@
+version: '3.8'
+
+services:
+  brandintelle-api-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: brandintelle-api-dev
+    ports:
+      - "7000:8080"
+      - "7001:8081"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=https://+:8081;http://+:8080
+      - DOTNET_USE_POLLING_FILE_WATCHER=true
+      - DOTNET_WATCH_RESTART_ON_RUDE_EDIT=true
+    volumes:
+      - .:/app
+      - /app/src/Brandintelle.API/bin
+      - /app/src/Brandintelle.API/obj
+      - /app/src/Brandintelle.Application/bin
+      - /app/src/Brandintelle.Application/obj
+      - /app/src/Brandintelle.Infrastructure/bin
+      - /app/src/Brandintelle.Infrastructure/obj
+      - /app/src/Brandintelle.Persistence/bin
+      - /app/src/Brandintelle.Persistence/obj
+      - /app/src/Brandintelle.Shared/bin
+      - /app/src/Brandintelle.Shared/obj
+      - /app/src/Brandintelle.Identity/bin
+      - /app/src/Brandintelle.Identity/obj
+    depends_on:
+      - redis-dev
+      - sql-server-dev
+    networks:
+      - brandintelle-dev-network
+    restart: unless-stopped
+
+  sql-server-dev:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: brandintelle-sqlserver-dev
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=DevPassword123!
+      - MSSQL_PID=Express
+    ports:
+      - "1434:1433"
+    volumes:
+      - sql-server-dev-data:/var/opt/mssql
+      - ./scripts:/docker-entrypoint-initdb.d
+    networks:
+      - brandintelle-dev-network
+    restart: unless-stopped
+
+  redis-dev:
+    image: redis:7-alpine
+    container_name: brandintelle-redis-dev
+    ports:
+      - "6380:6379"
+    volumes:
+      - redis-dev-data:/data
+    networks:
+      - brandintelle-dev-network
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+
+  # Optional: Database management tool
+  adminer:
+    image: adminer
+    container_name: brandintelle-adminer
+    ports:
+      - "8082:8080"
+    depends_on:
+      - sql-server-dev
+    networks:
+      - brandintelle-dev-network
+    restart: unless-stopped
+
+  # Optional: Redis management tool
+  redis-commander:
+    image: rediscommander/redis-commander:latest
+    container_name: brandintelle-redis-commander
+    ports:
+      - "8083:8081"
+    environment:
+      - REDIS_HOSTS=local:redis-dev:6379
+    depends_on:
+      - redis-dev
+    networks:
+      - brandintelle-dev-network
+    restart: unless-stopped
+
+volumes:
+  sql-server-dev-data:
+    driver: local
+  redis-dev-data:
+    driver: local
+
+networks:
+  brandintelle-dev-network:
+    driver: bridge

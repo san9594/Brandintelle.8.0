@@ -1,0 +1,39 @@
+[2025-11-10] [16:31:53] [Information]: BrandIntelle API Startup Started 
+
+[2025-11-10] [16:31:53] [Information]: BrandIntelle API Startup Completed 
+
+[2025-11-10] [16:31:54] [Information]: Cleaned up 0 old API logs 
+
+[2025-11-10] [16:31:54] [Information]: Monitoring cleanup completed at: "2025-11-10T16:31:54.4129030+05:30" 
+
+[2025-11-10] [16:40:00] [Information]: Enterprise login attempt for user: string, App: string 
+
+[2025-11-10] [16:40:12] [Error]: Error during token refresh 
+
+System.NotImplementedException: Refresh token functionality not implemented yet
+   at Brandintelle.Infrastructure.Services.AuthenticationService.RefreshTokenAsync(String refreshToken) in /Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Services/AuthenticationService.cs:line 425
+   at Brandintelle.API.Controllers.AuthController.RefreshToken(String refreshToken) in /Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.API/Controllers/AuthController.cs:line 179
+[2025-11-10] [16:56:53] [Error]: Error in monitoring background service 
+
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Brandintelle.Infrastructure.Services.MonitoringBackgroundService.ExecuteAsync(CancellationToken stoppingToken) in /Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Services/MonitoringBackgroundService.cs:line 34
+[2025-11-10] [16:56:57] [Information]: BrandIntelle API Startup Started 
+
+[2025-11-10] [16:56:57] [Information]: BrandIntelle API Startup Completed 
+
+[2025-11-10] [16:56:58] [Information]: Cleaned up 0 old API logs 
+
+[2025-11-10] [16:56:58] [Information]: Monitoring cleanup completed at: "2025-11-10T16:56:58.3566590+05:30" 
+
+[2025-11-10] [16:57:32] [Error]: Error in monitoring background service 
+
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at Brandintelle.Infrastructure.Services.MonitoringBackgroundService.ExecuteAsync(CancellationToken stoppingToken) in /Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Services/MonitoringBackgroundService.cs:line 34
+[2025-11-10] [16:57:36] [Information]: BrandIntelle API Startup Started 
+
+[2025-11-10] [16:57:36] [Information]: BrandIntelle API Startup Completed 
+
+[2025-11-10] [16:57:37] [Information]: Cleaned up 0 old API logs 
+
+[2025-11-10] [16:57:37] [Information]: Monitoring cleanup completed at: "2025-11-10T16:57:37.3981630+05:30" 
+

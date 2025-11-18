@@ -1,0 +1,602 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.API/Brandintelle.API.csproj": {}
+  },
+  "projects": {
+    "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.API/Brandintelle.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.API/Brandintelle.API.csproj",
+        "projectName": "Brandintelle.API",
+        "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.API/Brandintelle.API.csproj",
+        "packagesPath": "/Users/brandintelle/.nuget/packages/",
+        "outputPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/brandintelle/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj"
+              },
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/Brandintelle.Identity.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/Brandintelle.Identity.csproj"
+              },
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Brandintelle.Infrastructure.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Brandintelle.Infrastructure.csproj"
+              },
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/Brandintelle.Persistence.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/Brandintelle.Persistence.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Caching.StackExchangeRedis": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.osx-arm64",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/brandintelle/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj",
+        "projectName": "Brandintelle.Application",
+        "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj",
+        "packagesPath": "/Users/brandintelle/.nuget/packages/",
+        "outputPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/brandintelle/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.8.0, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[11.8.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/brandintelle/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/Brandintelle.Identity.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/Brandintelle.Identity.csproj",
+        "projectName": "Brandintelle.Identity",
+        "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/Brandintelle.Identity.csproj",
+        "packagesPath": "/Users/brandintelle/.nuget/packages/",
+        "outputPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Identity/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/brandintelle/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/brandintelle/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Brandintelle.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Brandintelle.Infrastructure.csproj",
+        "projectName": "Brandintelle.Infrastructure",
+        "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/Brandintelle.Infrastructure.csproj",
+        "packagesPath": "/Users/brandintelle/.nuget/packages/",
+        "outputPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/brandintelle/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj"
+              },
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/Brandintelle.Persistence.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/Brandintelle.Persistence.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Caching.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Hosting.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "Serilog.Extensions.Logging": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/brandintelle/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/Brandintelle.Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/Brandintelle.Persistence.csproj",
+        "projectName": "Brandintelle.Persistence",
+        "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/Brandintelle.Persistence.csproj",
+        "packagesPath": "/Users/brandintelle/.nuget/packages/",
+        "outputPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Persistence/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/brandintelle/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Application/Brandintelle.Application.csproj"
+              },
+              "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj": {
+                "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/brandintelle/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj",
+        "projectName": "Brandintelle.Shared",
+        "projectPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/Brandintelle.Shared.csproj",
+        "packagesPath": "/Users/brandintelle/.nuget/packages/",
+        "outputPath": "/Users/brandintelle/Documents/net-project /Brandintelle_8.0/src/Brandintelle.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/brandintelle/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/brandintelle/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
